@@ -1,0 +1,15 @@
+# Secrets — never commit
+party.json
+*.key
+*.pem
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Devin
+.devin/
